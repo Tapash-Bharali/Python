@@ -1,0 +1,5 @@
+print("Hello World")
+print("Tapash is my name")
+print("My age is 22")
+print(109)
+print(27+33)
